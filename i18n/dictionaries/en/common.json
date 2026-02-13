@@ -1,8 +1,84 @@
 {
+    "header": {
+        "programs": "Programs",
+        "about": "About Us",
+        "testimonials": "Testimonials",
+        "login": "Login",
+        "donate": "Donate"
+    },
     "hero": {
-        "title": "Empoderando a las futuras generaciones con Inteligencia Artificial",
-        "description": "Clubability es una organización sin fines de lucro dedicada a enseñar IA y programación a niños y madres de comunidades subrepresentadas.",
-        "cta_programs": "Ver Programas",
-        "cta_donate": "Hacer una Donación"
+        "badge": "Non-profit Organization",
+        "title_start": "Education for",
+        "title_highlight": "the whole FAMILY",
+        "description": "We teach children and mothers to use Artificial Intelligence. With your support, we can turn dreams into reality.",
+        "cta_programs": "View Programs",
+        "cta_donate": "Donate"
+    },
+    "about": {
+        "title": "Why study at Club Ability?",
+        "description": "We are dedicated to bridging the digital divide by providing accessible technology education.",
+        "card_1_title": "AI Workforce",
+        "card_1_desc": "Preparing the next generation for the future of work with AI skills.",
+        "card_2_title": "Tech for All",
+        "card_2_desc": "Inclusive technology courses for mothers and families.",
+        "card_3_title": "STEM Careers",
+        "card_3_desc": "Guiding students towards successful careers in Science, Technology, Engineering, and Math."
+    },
+    "stats": {
+        "students": "Students Impacted",
+        "workshops": "Workshops Delivered",
+        "satisfaction": "Satisfaction Rate",
+        "alliances": "Strategic Alliances"
+    },
+    "programs": {
+        "title": "Courses for the whole FAMILY",
+        "description": "From coding for kids to digital literacy for parents, we have something for everyone.",
+        "view_details": "View Details",
+        "kids_title": "AI for Kids",
+        "kids_desc": "Fun and interactive coding lessons.",
+        "kids_li_1": "Introduction to Python",
+        "kids_li_2": "Robotics Basics",
+        "kids_li_3": "Game Development",
+        "moms_title": "Technology for Moms",
+        "moms_desc": "Empowering mothers with digital skills.",
+        "moms_li_1": "Digital Literacy",
+        "moms_li_2": "Office Tools Mastery",
+        "moms_li_3": "AI for Productivity",
+        "camps_title": "Summer Camps",
+        "camps_desc": "Immersive tech experiences during summer.",
+        "camps_li_1": "Intensive Coding",
+        "camps_li_2": "project-based Learning",
+        "camps_li_3": "Outdoor Tech Activities"
+    },
+    "testimonials": {
+        "title": "Students Testimony",
+        "quote_1": "Club Ability has changed my life. I never thought I could learn to code, but now I'm building my own apps!",
+        "author_1": "Maria G.",
+        "role_1": "Student",
+        "quote_2": "The classes are so engaging and the teachers are wonderful. My son loves every session.",
+        "author_2": "Carlos R.",
+        "role_2": "Parent",
+        "quote_3": "The best investment for my family's future. Highly recommended!",
+        "author_3": "Ana P.",
+        "role_3": "Student"
+    },
+    "cta": {
+        "title": "With your support, we can turn dreams into reality",
+        "description": "Join as a sponsor and make it happen.",
+        "donate": "Donate",
+        "volunteer": "Volunteer"
+    },
+    "footer": {
+        "description": "Empowering families through technology and education.",
+        "programs": "Programs",
+        "legal": "Legal",
+        "follow": "Follow Us",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "cookies": "Cookie Policy",
+        "copyright": "Club Ability. All rights reserved."
+    },
+    "sponsors": {
+        "title": "Sponsors:"
     }
 }

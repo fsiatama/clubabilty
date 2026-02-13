@@ -1,8 +1,84 @@
 {
+    "header": {
+        "programs": "Programas",
+        "about": "Nosotros",
+        "testimonials": "Testimonios",
+        "login": "Ingresar",
+        "donate": "Donar"
+    },
     "hero": {
-        "title": "Empoderando a las futuras generaciones con Inteligencia Artificial",
-        "subtitle": "Clubability es una organización sin fines de lucro dedicada a enseñar IA y programación a niños y madres de comunidades subrepresentadas.",
-        "cta": "Ver Programas",
-        "donate": "Hacer una Donación"
+        "badge": "Organización Sin Fines de Lucro",
+        "title_start": "Educación para",
+        "title_highlight": "toda la FAMILIA",
+        "description": "Enseñamos a niños y madres a usar Inteligencia Artificial. Con tu apoyo, podemos convertir sueños en realidad.",
+        "cta_programs": "Ver Programas",
+        "cta_donate": "Donar"
+    },
+    "about": {
+        "title": "¿Por qué estudiar en Club Ability?",
+        "description": "Nos dedicamos a cerrar la brecha digital proporcionando educación tecnológica accesible.",
+        "card_1_title": "Fuerza Laboral de IA",
+        "card_1_desc": "Preparando a la próxima generación para el futuro del trabajo con habilidades de IA.",
+        "card_2_title": "Tecnología para Todos",
+        "card_2_desc": "Cursos de tecnología inclusivos para madres y familias.",
+        "card_3_title": "Carreras STEM",
+        "card_3_desc": "Guiando a los estudiantes hacia carreras exitosas en Ciencia, Tecnología, Ingeniería y Matemáticas."
+    },
+    "stats": {
+        "students": "Estudiantes Impactados",
+        "workshops": "Talleres Impartidos",
+        "satisfaction": "Tasa de Satisfacción",
+        "alliances": "Alianzas Estratégicas"
+    },
+    "programs": {
+        "title": "Cursos para toda la FAMILIA",
+        "description": "Desde programación para niños hasta alfabetización digital para padres, tenemos algo para todos.",
+        "view_details": "Ver Detalles",
+        "kids_title": "IA para Niños",
+        "kids_desc": "Lecciones de programación divertidas e interactivas.",
+        "kids_li_1": "Introducción a Python",
+        "kids_li_2": "Conceptos Básicos de Robótica",
+        "kids_li_3": "Desarrollo de Juegos",
+        "moms_title": "Tecnología para Mamás",
+        "moms_desc": "Empoderando a las madres con habilidades digitales.",
+        "moms_li_1": "Alfabetización Digital",
+        "moms_li_2": "Dominio de Herramientas de Oficina",
+        "moms_li_3": "IA para la Productividad",
+        "camps_title": "Campamentos de Verano",
+        "camps_desc": "Experiencias tecnológicas inmersivas durante el verano.",
+        "camps_li_1": "Programación Intensiva",
+        "camps_li_2": "Aprendizaje Basado en Proyectos",
+        "camps_li_3": "Actividades Tecnológicas al Aire Libre"
+    },
+    "testimonials": {
+        "title": "Testimonios de Estudiantes",
+        "quote_1": "Club Ability ha cambiado mi vida. ¡Nunca pensé que podría aprender a programar, pero ahora estoy creando mis propias aplicaciones!",
+        "author_1": "Maria G.",
+        "role_1": "Estudiante",
+        "quote_2": "Las clases son muy interesantes y los profesores son maravillosos. A mi hijo le encanta cada sesión.",
+        "author_2": "Carlos R.",
+        "role_2": "Padre",
+        "quote_3": "La mejor inversión para el futuro de mi familia. ¡Muy recomendado!",
+        "author_3": "Ana P.",
+        "role_3": "Estudiante"
+    },
+    "cta": {
+        "title": "Con tu apoyo, podemos convertir sueños en realidad",
+        "description": "Únete como patrocinador y haz que suceda.",
+        "donate": "Donar",
+        "volunteer": "Ser Voluntario"
+    },
+    "footer": {
+        "description": "Empoderando a las familias a través de la tecnología y la educación.",
+        "programs": "Programas",
+        "legal": "Legal",
+        "follow": "Síguenos",
+        "privacy": "Política de Privacidad",
+        "terms": "Términos de Servicio",
+        "cookies": "Política de Cookies",
+        "copyright": "Club Ability. Todos los derechos reservados."
+    },
+    "sponsors": {
+        "title": "Patrocinadores:"
     }
 }

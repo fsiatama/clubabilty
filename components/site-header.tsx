@@ -3,9 +3,15 @@
 import * as React from "react"
 import Link from "next/link"
 import { Menu, X } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import { CtaButton } from "@/components/landing/cta-button"
+import { LanguageSwitcher } from "@/components/language-switcher"
+import { Dictionary } from "@/i18n/get-dictionary"
 
-export function SiteHeader() {
+interface SiteHeaderProps {
+    dict: Dictionary<'common'>;
+}
+
+export function SiteHeader({ dict }: SiteHeaderProps) {
     const [isOpen, setIsOpen] = React.useState(false)
 
     return (
@@ -22,21 +28,22 @@ export function SiteHeader() {
                 {/* Desktop Navigation */}
                 <nav className="hidden md:flex items-center gap-6">
                     <Link href="#programs" className="text-sm font-medium transition-colors hover:text-primary">
-                        Programas
+                        {dict.header.programs}
                     </Link>
                     <Link href="#about" className="text-sm font-medium transition-colors hover:text-primary">
-                        Nosotros
+                        {dict.header.about}
                     </Link>
                     <Link href="#testimonials" className="text-sm font-medium transition-colors hover:text-primary">
-                        Testimonios
+                        {dict.header.testimonials}
                     </Link>
                     <div className="flex items-center gap-2">
-                        <Button variant="ghost" asChild>
-                            <Link href="https://www.clubability.org/login">Login</Link>
-                        </Button>
-                        <Button asChild>
-                            <Link href="https://www.clubability.org/dona/">Donar</Link>
-                        </Button>
+                        <CtaButton variant="ghost" asChild>
+                            <Link href="https://www.clubability.org/login">{dict.header.login}</Link>
+                        </CtaButton>
+                        <CtaButton asChild>
+                            <Link href="https://www.clubability.org/dona/">{dict.header.donate}</Link>
+                        </CtaButton>
+                        <LanguageSwitcher />
                     </div>
                 </nav>
 
@@ -58,29 +65,32 @@ export function SiteHeader() {
                             className="text-sm font-medium transition-colors hover:text-primary"
                             onClick={() => setIsOpen(false)}
                         >
-                            Programas
+                            {dict.header.programs}
                         </Link>
                         <Link
                             href="#about"
                             className="text-sm font-medium transition-colors hover:text-primary"
                             onClick={() => setIsOpen(false)}
                         >
-                            Nosotros
+                            {dict.header.about}
                         </Link>
                         <Link
                             href="#testimonials"
                             className="text-sm font-medium transition-colors hover:text-primary"
                             onClick={() => setIsOpen(false)}
                         >
-                            Testimonios
+                            {dict.header.testimonials}
                         </Link>
                         <div className="flex flex-col gap-2 mt-2">
-                            <Button variant="outline" asChild className="w-full justify-start">
-                                <Link href="https://www.clubability.org/login">Login</Link>
-                            </Button>
-                            <Button asChild className="w-full justify-start">
-                                <Link href="https://www.clubability.org/dona/">Donar</Link>
-                            </Button>
+                            <CtaButton variant="outline" asChild className="w-full justify-start">
+                                <Link href="https://www.clubability.org/login">{dict.header.login}</Link>
+                            </CtaButton>
+                            <CtaButton asChild className="w-full justify-start">
+                                <Link href="https://www.clubability.org/dona/">{dict.header.donate}</Link>
+                            </CtaButton>
+                            <div className="flex justify-start px-2 py-2">
+                                <LanguageSwitcher />
+                            </div>
                         </div>
                     </nav>
                 </div>

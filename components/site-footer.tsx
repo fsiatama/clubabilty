@@ -1,7 +1,12 @@
 import Link from "next/link"
 import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react"
+import { Dictionary } from "@/i18n/get-dictionary"
 
-export function SiteFooter() {
+interface SiteFooterProps {
+    dict: Dictionary<'common'>;
+}
+
+export function SiteFooter({ dict }: SiteFooterProps) {
     return (
         <footer className="w-full border-t bg-muted/40 py-12 md:py-16 lg:py-20">
             <div className="container mx-auto px-4 md:px-6">
@@ -13,11 +18,11 @@ export function SiteFooter() {
                             </span>
                         </Link>
                         <p className="text-sm text-muted-foreground w-full max-w-xs">
-                            Empoderando a la comunidad a través de la educación en tecnología e inteligencia artificial.
+                            {dict.footer.description}
                         </p>
                     </div>
                     <div className="grid gap-2">
-                        <h3 className="text-lg font-semibold">Programas</h3>
+                        <h3 className="text-lg font-semibold">{dict.footer.programs}</h3>
                         <Link href="#" className="text-sm text-muted-foreground hover:text-foreground">
                             AI para Niños
                         </Link>
@@ -29,19 +34,19 @@ export function SiteFooter() {
                         </Link>
                     </div>
                     <div className="grid gap-2">
-                        <h3 className="text-lg font-semibold">Legal</h3>
+                        <h3 className="text-lg font-semibold">{dict.footer.legal}</h3>
                         <Link href="#" className="text-sm text-muted-foreground hover:text-foreground">
-                            Privacidad
+                            {dict.footer.privacy}
                         </Link>
                         <Link href="#" className="text-sm text-muted-foreground hover:text-foreground">
-                            Términos
+                            {dict.footer.terms}
                         </Link>
                         <Link href="#" className="text-sm text-muted-foreground hover:text-foreground">
-                            Política de Cookies
+                            {dict.footer.cookies}
                         </Link>
                     </div>
                     <div className="grid gap-2">
-                        <h3 className="text-lg font-semibold">Síguenos</h3>
+                        <h3 className="text-lg font-semibold">{dict.footer.follow}</h3>
                         <div className="flex gap-4">
                             <Link href="https://facebook.com/clubability" target="_blank" className="text-muted-foreground hover:text-primary">
                                 <Facebook className="h-5 w-5" />
@@ -61,7 +66,7 @@ export function SiteFooter() {
                             </Link>
                         </div>
                         <p className="text-xs text-muted-foreground mt-4">
-                            © {new Date().getFullYear()} Clubability. Todos los derechos reservados.
+                            © {new Date().getFullYear()} {dict.footer.copyright}
                         </p>
                     </div>
                 </div>
