@@ -14,7 +14,7 @@ export function HeroSection({ dict }: HeroSectionProps) {
             {/* Background Image with Parallax-like feel */}
             <div className="absolute inset-0 z-0">
                 <Image
-                    src="/images/landing/hero_bg.png"
+                    src="/images/landing/hero_bg.jpg"
                     alt="Education for the whole family"
                     fill
                     priority

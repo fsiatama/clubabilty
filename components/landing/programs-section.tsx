@@ -31,7 +31,7 @@ export function ProgramsSection({ dict }: ProgramsSectionProps) {
                     <Card className="flex flex-col overflow-hidden border-0 shadow-lg group bg-card hover:shadow-2xl transition-all duration-500 rounded-3xl p-0">
                         <div className="relative h-64 w-full overflow-hidden bg-muted">
                             <Image
-                                src="https://placehold.co/600x400/3b82f6/ffffff/png?text=AI+for+Kids"
+                                src="/images/landing/program_kids.png"
                                 alt={dict.programs.kids_title}
                                 fill
                                 className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -76,7 +76,7 @@ export function ProgramsSection({ dict }: ProgramsSectionProps) {
                     <Card className="flex flex-col overflow-hidden border-0 shadow-lg group bg-card hover:shadow-2xl transition-all duration-500 rounded-3xl p-0">
                         <div className="relative h-64 w-full overflow-hidden bg-muted">
                             <Image
-                                src="https://placehold.co/600x400/ec4899/ffffff/png?text=Tech+for+Moms"
+                                src="/images/landing/program_moms.png"
                                 alt={dict.programs.moms_title}
                                 fill
                                 className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -121,7 +121,7 @@ export function ProgramsSection({ dict }: ProgramsSectionProps) {
                     <Card className="flex flex-col overflow-hidden border-0 shadow-lg group bg-card hover:shadow-2xl transition-all duration-500 rounded-3xl p-0">
                         <div className="relative h-64 w-full overflow-hidden bg-muted">
                             <Image
-                                src="https://placehold.co/600x400/22c55e/ffffff/png?text=Summer+Camps"
+                                src="/images/landing/program_camps.png"
                                 alt={dict.programs.camps_title}
                                 fill
                                 className="object-cover transition-transform duration-700 group-hover:scale-105"
