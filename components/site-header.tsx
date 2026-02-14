@@ -45,7 +45,7 @@ export function SiteHeader({ dict }: SiteHeaderProps) {
                     </Link>
                     <div className="flex items-center gap-2">
                         <CtaButton variant="ghost" asChild>
-                            <Link href="/login">{dict.header.login}</Link>
+                            <Link href="/sign-in">{dict.header.login}</Link>
                         </CtaButton>
                         <CtaButton asChild>
                             <Link href="https://www.clubability.org/dona/">{dict.header.donate}</Link>

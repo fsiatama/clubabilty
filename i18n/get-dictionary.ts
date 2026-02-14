@@ -5,12 +5,15 @@ import type { Locale } from "@/lib/i18n-config";
 const dictionaries = {
   en: {
     common: () =>
-      import("@/i18n/dictionaries/en/common.json").then((module) => module.default)
+      import("@/i18n/dictionaries/en/common.json").then((module) => module.default),
+    auth: () =>
+      import("@/i18n/dictionaries/en/auth.json").then((module) => module.default)
   },
   es: {
     common: () =>
       import("@/i18n/dictionaries/es/common.json").then((module) => module.default),
-
+    auth: () =>
+      import("@/i18n/dictionaries/es/auth.json").then((module) => module.default)
   },
 };
 
