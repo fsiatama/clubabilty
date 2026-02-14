@@ -28,11 +28,14 @@ export function SponsorsSection({ dict }: SponsorsSectionProps) {
     ]
 
     return (
-        <section className="py-20 md:py-32 bg-background">
+        <section className="py-32 bg-slate-50/50 border-t border-border/40 overflow-hidden">
             <div className="container mx-auto px-4 md:px-6">
-                <div className="flex flex-col items-center text-center mb-12">
-                    <h2 className="mb-6 text-center font-medium text-lg text-muted-foreground tracking-tight md:text-2xl uppercase">
-                        {dict.sponsors?.title || "SPONSORS"}
+                <div className="flex flex-col items-center text-center mb-20">
+                    <span className="text-xs font-semibold tracking-[0.2em] text-muted-foreground uppercase mb-4">
+                        {dict.sponsors?.label || "Nuestra Comunidad"}
+                    </span>
+                    <h2 className="text-3xl font-bold tracking-tight md:text-5xl text-foreground mb-6">
+                        {dict.sponsors?.title || "Patrocinadores"}
                     </h2>
                 </div>
 
@@ -46,10 +49,17 @@ export function SponsorsSection({ dict }: SponsorsSectionProps) {
                                 width: 150,
                                 height: 50
                             }}
-                            className="bg-secondary/10 dark:bg-secondary/5 hover:bg-secondary/20 transition-colors"
+                            className="bg-white hover:bg-white shadow-sm hover:shadow-md transition-all duration-500 grayscale hover:grayscale-0 border border-border/20"
                         />
                     ))}
                 </LogoCloud>
+
+                <div className="mt-24 text-center">
+                    <p className="text-muted-foreground mb-6 text-lg">{dict.sponsors?.cta_text || "¿Quieres apoyar nuestra misión?"}</p>
+                    <Link href="https://www.clubability.org/dona/" className="inline-flex items-center justify-center rounded-full bg-foreground text-background px-8 py-3 text-sm font-medium transition-colors hover:bg-foreground/80">
+                        {dict.sponsors?.cta_button || "Conviértete en Patrocinador"}
+                    </Link>
+                </div>
             </div>
         </section>
     )

@@ -22,15 +22,18 @@
         "card_2_title": "Tech for All",
         "card_2_desc": "Inclusive technology courses for mothers and families.",
         "card_3_title": "STEM Careers",
-        "card_3_desc": "Guiding students towards successful careers in Science, Technology, Engineering, and Math."
+        "card_3_desc": "Guiding students towards successful careers in Science, Technology, Engineering, and Math.",
+        "join_movement": "Join the Movement"
     },
     "stats": {
+        "title": "Our Impact",
         "students": "Students Impacted",
         "workshops": "Workshops Delivered",
         "satisfaction": "Satisfaction Rate",
         "alliances": "Strategic Alliances"
     },
     "programs": {
+        "label": "Programs",
         "title": "Courses for the whole FAMILY",
         "description": "From coding for kids to digital literacy for parents, we have something for everyone.",
         "view_details": "View Details",
@@ -47,10 +50,11 @@
         "camps_title": "Summer Camps",
         "camps_desc": "Immersive tech experiences during summer.",
         "camps_li_1": "Intensive Coding",
-        "camps_li_2": "project-based Learning",
+        "camps_li_2": "Project-based Learning",
         "camps_li_3": "Outdoor Tech Activities"
     },
     "testimonials": {
+        "label": "TESTIMONIALS",
         "title": "Students Testimony",
         "quote_1": "Club Ability has changed my life. I never thought I could learn to code, but now I'm building my own apps!",
         "author_1": "Maria G.",
@@ -71,6 +75,9 @@
     "footer": {
         "description": "Empowering families through technology and education.",
         "programs": "Programs",
+        "programs_ai_kids": "AI for Kids",
+        "programs_tech_moms": "Tech for Moms",
+        "programs_summer_camps": "Summer Camps",
         "legal": "Legal",
         "follow": "Follow Us",
         "privacy": "Privacy Policy",
@@ -79,6 +86,13 @@
         "copyright": "Club Ability. All rights reserved."
     },
     "sponsors": {
-        "title": "Sponsors:"
+        "label": "Our Community",
+        "title": "Sponsors",
+        "cta_text": "Do you want to support our mission?",
+        "cta_button": "Become a Sponsor"
+    },
+    "awards": {
+        "label": "Recognition",
+        "title": "Awards and Recognition"
     }
 }

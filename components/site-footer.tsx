@@ -1,4 +1,5 @@
 import Link from "next/link"
+import Image from "next/image"
 import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react"
 import { Dictionary } from "@/i18n/get-dictionary"
 
@@ -13,9 +14,13 @@ export function SiteFooter({ dict }: SiteFooterProps) {
                 <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
                     <div className="flex flex-col gap-4">
                         <Link href="/" className="flex items-center space-x-2">
-                            <span className="text-xl font-bold bg-gradient-to-r from-primary to-purple-600 bg-clip-text text-transparent">
-                                Clubability
-                            </span>
+                            <Image
+                                src="/logo.png"
+                                alt="Clubability Logo"
+                                width={150}
+                                height={50}
+                                className="h-12 w-auto object-contain"
+                            />
                         </Link>
                         <p className="text-sm text-muted-foreground w-full max-w-xs">
                             {dict.footer.description}
@@ -24,13 +29,13 @@ export function SiteFooter({ dict }: SiteFooterProps) {
                     <div className="grid gap-2">
                         <h3 className="text-lg font-semibold">{dict.footer.programs}</h3>
                         <Link href="#" className="text-sm text-muted-foreground hover:text-foreground">
-                            AI para Niños
+                            {dict.footer.programs_ai_kids || "AI para Niños"}
                         </Link>
                         <Link href="#" className="text-sm text-muted-foreground hover:text-foreground">
-                            Tecnología para Madres
+                            {dict.footer.programs_tech_moms || "Tecnología para Madres"}
                         </Link>
                         <Link href="#" className="text-sm text-muted-foreground hover:text-foreground">
-                            Summer Camps
+                            {dict.footer.programs_summer_camps || "Summer Camps"}
                         </Link>
                     </div>
                     <div className="grid gap-2">

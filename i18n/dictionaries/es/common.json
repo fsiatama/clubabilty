@@ -22,15 +22,18 @@
         "card_2_title": "Tecnología para Todos",
         "card_2_desc": "Cursos de tecnología inclusivos para madres y familias.",
         "card_3_title": "Carreras STEM",
-        "card_3_desc": "Guiando a los estudiantes hacia carreras exitosas en Ciencia, Tecnología, Ingeniería y Matemáticas."
+        "card_3_desc": "Guiando a los estudiantes hacia carreras exitosas en Ciencia, Tecnología, Ingeniería y Matemáticas.",
+        "join_movement": "Únete al cambio"
     },
     "stats": {
+        "title": "Nuestro Impacto",
         "students": "Estudiantes Impactados",
         "workshops": "Talleres Impartidos",
         "satisfaction": "Tasa de Satisfacción",
         "alliances": "Alianzas Estratégicas"
     },
     "programs": {
+        "label": "Programas",
         "title": "Cursos para toda la FAMILIA",
         "description": "Desde programación para niños hasta alfabetización digital para padres, tenemos algo para todos.",
         "view_details": "Ver Detalles",
@@ -51,6 +54,7 @@
         "camps_li_3": "Actividades Tecnológicas al Aire Libre"
     },
     "testimonials": {
+        "label": "TESTIMONIOS",
         "title": "Testimonios de Estudiantes",
         "quote_1": "Club Ability ha cambiado mi vida. ¡Nunca pensé que podría aprender a programar, pero ahora estoy creando mis propias aplicaciones!",
         "author_1": "Maria G.",
@@ -71,6 +75,9 @@
     "footer": {
         "description": "Empoderando a las familias a través de la tecnología y la educación.",
         "programs": "Programas",
+        "programs_ai_kids": "IA para Niños",
+        "programs_tech_moms": "Tecnología para Madres",
+        "programs_summer_camps": "Summer Camps",
         "legal": "Legal",
         "follow": "Síguenos",
         "privacy": "Política de Privacidad",
@@ -79,6 +86,13 @@
         "copyright": "Club Ability. Todos los derechos reservados."
     },
     "sponsors": {
-        "title": "Patrocinadores:"
+        "label": "Nuestra Comunidad",
+        "title": "Patrocinadores",
+        "cta_text": "¿Quieres apoyar nuestra misión?",
+        "cta_button": "Conviértete en Patrocinador"
+    },
+    "awards": {
+        "label": "Reconocimientos",
+        "title": "Premios y Reconocimientos"
     }
 }
